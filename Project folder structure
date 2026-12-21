@@ -1,0 +1,12 @@
+stockwise/
+│
+├── index.html
+├── package.json
+├── README.md
+├── LICENSE
+├── .gitignore
+│
+└── src/
+    ├── main.jsx
+    ├── App.jsx
+    └── styles.css
